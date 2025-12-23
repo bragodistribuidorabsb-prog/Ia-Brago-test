@@ -1,0 +1,7 @@
+{
+  "name": "Brago BI: Assistente IA SMarketing",
+  "description": "An interactive business intelligence dashboard for Brago Distribuidora. It uses AI to analyze product data and generate actionable insights for cross-selling, client reactivation, and segment analysis to help increase the average ticket and recover clients.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
